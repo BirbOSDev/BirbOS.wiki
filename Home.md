@@ -1,3 +1,3 @@
-Welcome to the BirbOS wiki!
+_**Welcome to the BirbOS wiki!**_
 
 Dukemz will write something here later.
